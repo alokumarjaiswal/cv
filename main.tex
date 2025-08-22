@@ -1,0 +1,100 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{fontawesome5}
+\usepackage{url}
+
+% Set page margins
+\geometry{a4paper, margin=0.75in}
+
+% Remove default page numbers
+\pagestyle{empty}
+
+% Custom section formatting
+\titleformat{\section}
+  {\large\scshape\raggedright}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+\titlespacing*{\section}{0pt}{1ex}{0.5ex}
+
+% Custom subsection formatting
+\titleformat{\subsection}
+  {\normalsize\bfseries\raggedright}
+  {}
+  {0em}
+  {}
+\titlespacing*{\subsection}{0pt}{0.5ex}{0.2ex}
+
+% Adjust itemize spacing
+\setlist[itemize]{noitemsep, topsep=0.5ex, leftmargin=*}
+
+\begin{document}
+
+% Header
+\begin{center}
+  {\LARGE\bfseries Alok Kumar Jaiswal} \\[0.5ex]
+  \href{mailto:alokumarjaiswal@gmail.com}{\faEnvelope~alokumarjaiswal@gmail.com} \quad
+  \href{https://www.linkedin.com/in/alokumarjaiswal}
+  {\faLinkedin~linkedin.com/alokumarjaiswal} \quad
+  \href{https://github.com/alokumarjaiswal}{\faGithub~github.com/alokumarjaiswal} \\[0.5ex]
+  Gurugram, 122103
+\end{center}
+
+% Summary
+\section{Summary}
+Detail-oriented engineering student with a strong foundation in web development and a growing passion for creative web technologies and cloud computing. I am adept at building responsive interfaces and always eager to learn new tools and techniques. Looking for an internship to gain industry experience.
+
+% Skills
+\section{Skills}
+\begin{itemize}
+  \item \textbf{Languages:} Python (intermediate)
+  \item \textbf{Technologies:} AWS (Foundational), Django, React, WordPress (Content Management, SEO, Plugins, etc.)
+  \item \textbf{Core:} Data Structures \& Algorithms, Version Control (Git \& GitHub)
+  \item \textbf{Soft Skills:} Adaptability, Keen Eye for Detail
+\end{itemize}
+
+% Projects
+\section{Projects}
+\subsection{University Project Management System}
+\begin{itemize}
+  \item UPMS is an enterprise-grade project management system designed specifically for universities. It implements a realistic organizational hierarchy that mirrors actual academic institutions and provides powerful tools for managing student groups, projects, and administrative workflows. \hfill 2025 -- Present
+  \item Developed a comprehensive Django REST API for managing university semester projects with hierarchical organizational structure, auto-generated unique IDs, and advanced project lifecycle management. 
+  (\href{https://github.com/alokumarjaiswal/upms}{GitHub})
+\end{itemize}
+
+% Experience
+\section{Experience}
+\subsection{Internship}
+\begin{itemize}
+  \item Intern - Python at Mind Aviator Technologies \& Services Pvt. Ltd. \hfill June 2 -- August 2, 2025
+  \item Worked on a data extractor project, wrote custom parsers for specific PDFs, utilized MongoDB for handling unstructured data. (\href{https://github.com/alokumarjaiswal/pdf2data}{GitHub}).
+  \item Working on a web-scraping project, writing scrapers for Google Maps Business Profiles. The goal is to automate business-data extraction. I am using Playwright. (\href{https://github.com/alokumarjaiswal/gmaps_scraper}{GitHub}).
+\end{itemize}
+
+% Education
+\section{Education}
+\subsection{Bachelor of Technology in Computer Science}
+K.R. Mangalam University, Gurugram \hfill 2022 -- Present \\[0.2ex]
+\begin{itemize}
+  \item SGPA: 7.0
+\end{itemize}
+
+\subsection{Senior Secondary Education -- PCM}
+Ingraham Institute English School \hfill 2021 \\[0.2ex]
+\begin{itemize}
+  \item Percentage: 88.8
+\end{itemize}
+
+% Additional Information
+\section{Certifications}
+\begin{itemize}
+  \item AWS Certified Cloud Practitioner (CLF-C02), Amazon Web Services, 2025 \\
+  \href{https://www.credly.com/badges/8467a877-7cb9-425f-8808-b4bb5c5d9300/public_url}{Badge: Credly}
+\end{itemize}
+
+\end{document}
